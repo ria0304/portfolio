@@ -1,8 +1,9 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  
+ 
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Ria S. | Software Engineer & Data Science Student | Portfolio</title>
   <meta name="description" content="Ria S. — 3rd year CS & Data Science student building AI apps on AWS. Featured projects: WYA, Luna AI Stylist, BookNest+, Bitcoin fraud detection.">
@@ -285,7 +286,7 @@
       box-shadow: 0 16px 40px rgba(0,0,0,0.08);
     }
 
-    
+   
     .proj-card.atelier {
       grid-column: span 2;
       background: linear-gradient(135deg, rgba(46,20,40,0.93) 0%, rgba(38,28,58,0.95) 50%, rgba(18,42,46,0.93) 100%);
@@ -528,7 +529,7 @@
       .cta-banner h3 { font-size: 1.3rem; }
     }
 
-  
+ 
 
     @keyframes fadeUp   { from { opacity: 0; transform: translateY(22px); } }
     @keyframes lineUp   { from { transform: translateY(110%); } }
@@ -552,7 +553,7 @@
       50%      { transform: scale(1.35) rotate(90deg); }
     }
 
-    
+   
     #progress {
       position: fixed; top: 0; left: 0; width: 100%; height: 3px;
       background: linear-gradient(90deg, var(--red), var(--gold));
@@ -577,7 +578,7 @@
       opacity: 0; pointer-events: none;
     }
 
-    
+   
     .cursor-glow {
       position: fixed; top: 0; left: 0; width: 400px; height: 400px;
       border-radius: 50%; pointer-events: none; z-index: 1;
@@ -586,7 +587,7 @@
     }
     section, footer { position: relative; z-index: 2; }
 
-    
+   
     .sh::after {
       content: ''; display: block; height: 3px; width: 0;
       margin-top: 0.7rem; border-radius: 2px;
@@ -594,7 +595,7 @@
       animation: growBar 0.8s 0.35s var(--ease-out) forwards;
     }
 
-  
+ 
     #hero { position: relative; }
     .fu { animation: fadeUp 0.85s var(--ease-out) backwards; animation-delay: calc(var(--i, 0) * 90ms + 120ms); }
     .line { display: block; overflow: hidden; padding-bottom: 0.12em; margin-bottom: -0.12em; }
@@ -634,7 +635,7 @@
     .floaties span:nth-child(even) { color: var(--gold); opacity: 0.3; }
     #hero > *:not(.floaties) { position: relative; z-index: 1; }
 
-  
+ 
     .pill, .tag {
       animation: popIn 0.5s cubic-bezier(0.3, 1.5, 0.5, 1) backwards;
       animation-delay: calc(var(--ti, 0) * 40ms + 350ms);
@@ -733,7 +734,7 @@
     .f-in  { animation: fadeUp 0.55s var(--ease-out) backwards; animation-delay: var(--fd, 0ms); }
     .f-out { animation: fadeOut 0.25s ease-in forwards; }
 
-    
+   
     .to-top {
       position: fixed; right: 22px; bottom: 22px; width: 48px; height: 48px;
       border: none; border-radius: 50%; cursor: pointer; z-index: 250;
@@ -940,7 +941,7 @@
 
     </div>
 
-    
+   
     <div class="proj-card">
       <div class="proj-eyebrow">Systems Programming · Fully Built</div>
       <div class="proj-title">Lumen — A 32-bit x86 Operating System</div>
@@ -1026,7 +1027,7 @@
       </div>
     </div>
 
-  
+ 
     <div class="proj-card">
       <div class="proj-eyebrow">Machine Learning · FinTech</div>
       <div class="proj-title">Bitcoin Fraud Detection</div>
@@ -1064,7 +1065,7 @@
       </div>
     </div>
 
-    
+   
     <div class="proj-card">
       <div class="proj-eyebrow">Computer Vision · Part of TryOn</div>
       <div class="proj-title">3D Mannequin Garment Viewer</div>
@@ -1310,7 +1311,7 @@
         <div class="patent-meta">
           Conference Paper &nbsp;·&nbsp; <span>MARC 2027</span>, 5th International Conference on Machine Learning, Advances in Computing, Renewable Energy and Communication, SRHU University, Dehradun &nbsp;·&nbsp; Paper ID <span>280</span> &nbsp;·&nbsp; 21–22 Jan 2027 &nbsp;·&nbsp; <a href="https://marc2027.srhu.edu.in/" target="_blank" rel="noopener">Conference website →</a>
         </div>
-        <div class="patent-status accepted">Accepted · Camera-Ready Pending</div>
+        <div class="patent-status accepted">Accepted · Camera-Ready Submitted</div>
       </div>
     </div>
     <div class="patent-item">
@@ -1326,7 +1327,7 @@
       <div>
         <div class="patent-title">Velaris — From Inspiration to Jewellery Design</div>
         <div class="patent-meta">
-          Conference Paper &nbsp;·&nbsp; <span>SOCPROS 2027</span>, IIT Roorkee &nbsp;·&nbsp; Paper ID <span>107</span> &nbsp;·&nbsp; <a href="https://socpros2027.iitr.ac.in/" target="_blank" rel="noopener">Conference website →</a>
+          Conference Paper &nbsp;·&nbsp; <span>SOCPROS 2027</span>, IIT Roorkee &nbsp;·&nbsp; Paper ID <span>107</span> &nbsp;·&nbsp; 8–10 Mar 2027 &nbsp;·&nbsp; <a href="https://socpros2027.iitr.ac.in/" target="_blank" rel="noopener">Conference website →</a>
         </div>
         <div class="patent-status">Awaiting Decision · by 20 Jan 2027</div>
       </div>
@@ -1514,7 +1515,7 @@
     els.forEach(el => io.observe(el));
   }
 
-  
+ 
   function movePill() {
     const a = document.querySelector('.nav-links button.active');
     const p = document.getElementById('navPill');
@@ -1524,12 +1525,12 @@
     p.style.opacity = 1;
   }
 
-  
+ 
   function runCounts() {
     const boxes = document.querySelectorAll('#research .patent-box');
     const totals = {
       projects: document.querySelectorAll('#projects .proj-card').length,
-      
+     
       accepted: boxes[0] ? boxes[0].querySelectorAll('.patent-status.accepted').length : 0,
       submitted: boxes[0] ? [...boxes[0].querySelectorAll('.patent-status')].filter(s => s.classList.contains('accepted') || /^(Submitted|Awaiting Decision)/.test(s.textContent.trim())).length : 0,
       idf: boxes[2] ? [...boxes[2].querySelectorAll('.patent-meta')].filter(m => m.textContent.includes('IDF Accepted')).length : 0,
@@ -1599,7 +1600,7 @@
       container.appendChild(item);
     });
 
-    
+   
     const fixedLearnings = [
       { text: 'Using GATv2 with a MetaEnsemble stacker, heterophily-aware readout and NT-Xent contrastive loss to detect illicit Bitcoin transactions, beating published EvolveGCN baselines on AUC and F1.' },
       { text: 'Turning a customer\'s vague jewellery idea into a structured spec sheet (metal, stone, cut, setting, occasion) and a PDF brief a jeweller can quote from, cutting down design revision rounds.' },
@@ -1625,7 +1626,7 @@
     });
   }
 
-  
+ 
   (function () {
     const el = document.getElementById('typed');
     const words = ['ML models', 'full-stack apps', 'AI products', 'graph neural networks', 'fashion tech'];
@@ -1664,7 +1665,7 @@
   addEventListener('scroll', onScroll, { passive: true });
   addEventListener('resize', movePill);
 
-  
+ 
   const glow = document.querySelector('.cursor-glow');
   if (fine && !reduce) {
     let gx = 0, gy = 0, tx = 0, ty = 0;
@@ -1712,10 +1713,10 @@
     glow.remove();
   }
 
-  
+ 
   document.getElementById('toTop').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
-  
+ 
   document.querySelectorAll('.sh').forEach(h => {
     let i = 0;
     [...h.childNodes].forEach(n => {
@@ -1739,7 +1740,7 @@
     [...names, ...names].forEach(n => { const s = document.createElement('span'); s.textContent = n; track.appendChild(s); });
   })();
 
-  
+ 
   (function () {
     const cards = [...document.querySelectorAll('#projects .proj-card')];
     const catMap = {
