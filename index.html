@@ -461,6 +461,8 @@
     .learning-item::before { content: "🔹"; font-size: 0.75rem; flex-shrink: 0; margin-top: 1px; }
     .learning-item a { color: var(--red); text-decoration: none; font-weight: 500; }
     .learning-item a:hover { text-decoration: underline; }
+    .learning-item.highlight { border: 1px solid var(--red); border-left-width: 4px; border-radius: 8px; padding: 0.75rem 0.9rem; margin-bottom: 0.5rem; font-weight: 600; }
+    .learning-item.highlight::before { content: "⭐"; }
 
     .cta-banner {
       background: linear-gradient(135deg, rgba(28,24,18,0.9) 0%, rgba(45,37,32,0.92) 100%);
@@ -978,7 +980,7 @@
       <div class="proj-footer">
         <span class="live-badge">Fully Built</span>
         <span class="wip-badge">Backend Paused (Cost Mgmt)</span>
-        <span class="idf-badge">IDF Accepted (E-Cell)</span>
+        <span class="idf-badge">Patent Published</span>
         <span class="accepted-badge">Paper Accepted · EDGEI 2026 (Springer LNNS)</span>
         <a class="proj-link" href="https://github.com/ria0304/WYA-Whats-Your-Aesthetic" target="_blank">GitHub →</a>
       </div>
@@ -1009,8 +1011,8 @@
 
     <div class="proj-card">
       <div class="proj-eyebrow">Game Development · 3D Virtual World · Early Development</div>
-      <div class="proj-title">ORVYNE — An AI-Powered Personalised 3D Virtual World</div>
-      <div class="proj-desc">A platform that brings my independent AI products — BATISSE (floor plan to 3D home), WYA, TryOn, Velaris, and Luna — into one explorable 3D environment centred on a personalised home, instead of five separate web apps. A FastAPI integration gateway with per-project service adapters connects them while each keeps its own backend and database, with 23 integration tests passing. The React + Three.js frontend currently has a GLTF model viewer, scene rendering, and player and camera state. Still in early development: movement and physics, collision, walk-through rooms, a 3D Luna companion, and inventory are not built yet.</div>
+      <div class="proj-title">ORVYNE — A Personalised 3D World Game</div>
+      <div class="proj-desc">A 3D game we have just started building, set in a personalised home world that will bring BATISSE (floor plan to 3D home), WYA, TryOn, Velaris and Luna into one place. So far there is a FastAPI gateway connecting the apps and an early React + Three.js scene with a GLTF model viewer and player and camera state. Gameplay, including movement, physics, collision, walk-through rooms, a 3D Luna companion and inventory, is still to be built.</div>
       <div class="proj-tags">
         <span class="proj-tag">React</span>
         <span class="proj-tag">TypeScript</span>
@@ -1603,16 +1605,16 @@
 
    
     const fixedLearnings = [
-      { text: 'Reducing object hallucination in vision-language models at decoding time, by penalising tokens the image does not support, with no retraining.' },
-      { text: 'Running a counterfactual fairness test on deepfake detection and reporting the negative result with its limits.' },
-      { text: 'Building paging, preemptive multitasking, fork/exec and a persistent filesystem for a 32-bit x86 operating system in C and Assembly.' },
-      { text: 'Fitting garment cutouts onto a mannequin with MediaPipe pose landmarks and thin-plate-spline warping.' },
-      { text: 'Connecting independent apps through a FastAPI gateway with per-project adapters, so each keeps its own backend and database.' },
-      { text: 'Streaming LLM answers over Server-Sent Events and rendering them as handwritten pages on an HTML canvas.' }
+      { text: 'ORVYNE: kicking off a 3D game that brings five AI products (BATISSE, WYA, TryOn, Velaris and Luna) into one personalised world.', link: 'https://github.com/ria0304/ORVYNE', highlight: true },
+      { text: 'Vision-language models: reducing hallucinated objects at decoding time by penalising what the image doesn\'t support, with zero retraining.' },
+      { text: 'Responsible AI: stress-testing deepfake detection with counterfactual fairness experiments, and reporting the negative result and its limits openly.' },
+      { text: 'Systems programming: building a 32-bit x86 OS from the ground up in C and Assembly, with paging, preemptive multitasking, fork/exec and a persistent filesystem.' },
+      { text: 'Computer vision: fitting real garment cutouts to a mannequin using MediaPipe pose landmarks and thin-plate-spline warping.' },
+      { text: 'Real-time GenAI: streaming LLM answers over Server-Sent Events and rendering them live as handwritten pages on HTML canvas.' }
     ];
     fixedLearnings.forEach(entry => {
       const item = document.createElement('div');
-      item.className = 'learning-item';
+      item.className = entry.highlight ? 'learning-item highlight' : 'learning-item';
       if (entry.link) {
         item.textContent = entry.text + ' ';
         const a = document.createElement('a');
