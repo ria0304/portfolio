@@ -832,9 +832,8 @@
     <div class="stat"><div class="stat-n" data-count="projects">0</div><div class="stat-l">Projects</div></div>
     <div class="stat"><div class="stat-n" data-count="accepted">0</div><div class="stat-l">Papers Accepted</div></div>
     <div class="stat"><div class="stat-n" data-count="submitted">0</div><div class="stat-l">Papers Submitted</div></div>
-    <div class="stat"><div class="stat-n" data-count="idf">0</div><div class="stat-l">IDF Accepted</div></div>
     <div class="stat"><div class="stat-n" data-count="idfSubmitted">0</div><div class="stat-l">IDF Submitted</div></div>
-    <div class="stat"><div class="stat-n" data-count="published">0</div><div class="stat-l">Patent Published</div></div>
+    <div class="stat"><div class="stat-n" data-count="published">0</div><div class="stat-l">Patents Published</div></div>
   </div>
   <div class="hero-meta fu" style="--i:8">
     <span>📍 New Delhi, India</span>
@@ -1380,11 +1379,11 @@
     </div>
     <div class="patent-item">
       <div>
-        <div class="patent-title">Greywater</div>
+        <div class="patent-title">An Intelligent Sensor-Based System for Greywater Quality Monitoring and AI-Assisted Reuse Recommendation</div>
         <div class="patent-meta">
-          IDF Accepted &nbsp;·&nbsp; Co-inventor with <span>Mitakshi Sinha</span> &nbsp;·&nbsp; Manipal University Jaipur, 2026
+          IDF Accepted &nbsp;·&nbsp; Application No. <span>202611129556 A</span> &nbsp;·&nbsp; Filed 30 Oct 2026 &nbsp;·&nbsp; Published 11 Dec 2026, Patent Office Journal No. 50/2026 &nbsp;·&nbsp; Co-inventors <span>Dr. Santosh Rajak</span>, <span>Dr. Shitanshu Jain</span> &amp; <span>Mitakshi Sinha</span> &nbsp;·&nbsp; Manipal University Jaipur
         </div>
-        <div class="patent-status">Fee Paid · Filing in Process</div>
+        <div class="patent-status accepted">Application Published</div>
       </div>
     </div>
     <div class="patent-item">
@@ -1535,8 +1534,7 @@
      
       accepted: boxes[0] ? boxes[0].querySelectorAll('.patent-status.accepted').length : 0,
       submitted: boxes[0] ? [...boxes[0].querySelectorAll('.patent-status')].filter(s => s.classList.contains('accepted') || /^(Submitted|Awaiting Decision)/.test(s.textContent.trim())).length : 0,
-      idf: boxes[2] ? [...boxes[2].querySelectorAll('.patent-meta')].filter(m => m.textContent.includes('IDF Accepted')).length : 0,
-      idfSubmitted: boxes[2] ? [...boxes[2].querySelectorAll('.patent-status')].filter(s => s.textContent.trim() !== 'Draft Submitted').length : 0,
+      idfSubmitted: 2,
       published: boxes[2] ? [...boxes[2].querySelectorAll('.patent-status')].filter(s => s.textContent.trim() === 'Application Published').length : 0
     };
     document.querySelectorAll('[data-count]').forEach(el => {
