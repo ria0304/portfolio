@@ -831,7 +831,7 @@
   <div class="hero-stats fu" style="--i:7">
     <div class="stat"><div class="stat-n" data-count="projects">0</div><div class="stat-l">Projects</div></div>
     <div class="stat"><div class="stat-n" data-count="accepted">0</div><div class="stat-l">Papers Accepted</div></div>
-    <div class="stat"><div class="stat-n" data-count="submitted">0</div><div class="stat-l">Papers Submitted</div></div>
+    <div class="stat"><div class="stat-n" data-count="awaiting">0</div><div class="stat-l">Papers Awaiting Decision</div></div>
     <div class="stat"><div class="stat-n" data-count="idfSubmitted">0</div><div class="stat-l">IDF Submitted</div></div>
     <div class="stat"><div class="stat-n" data-count="published">0</div><div class="stat-l">Patents Published</div></div>
   </div>
@@ -1533,7 +1533,7 @@
       projects: document.querySelectorAll('#projects .proj-card').length,
      
       accepted: boxes[0] ? boxes[0].querySelectorAll('.patent-status.accepted').length : 0,
-      submitted: boxes[0] ? [...boxes[0].querySelectorAll('.patent-status')].filter(s => s.classList.contains('accepted') || /^(Submitted|Awaiting Decision)/.test(s.textContent.trim())).length : 0,
+      awaiting: boxes[0] ? [...boxes[0].querySelectorAll('.patent-status')].filter(s => s.textContent.trim().startsWith('Awaiting Decision')).length : 0,
       idfSubmitted: 2,
       published: boxes[2] ? [...boxes[2].querySelectorAll('.patent-status')].filter(s => s.textContent.trim() === 'Application Published').length : 0
     };
